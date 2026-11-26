@@ -17,7 +17,7 @@ title = "ThinkInfra"
 [params.author]
   name = "George Boone"
   image = "logo.svg"
-  headline = "Cloud & Data Engineer. Infrastructure Enthusiast."
+  headline = "Exploring enterprise and service provider tech, data driven operations, and innovation in the dawn of AI."
   links = [
     { youtube = "https://www.youtube.com/@thinkinfra" },
     { x-twitter = "https://x.com/thinkinfra" },
